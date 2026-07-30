@@ -1,0 +1,22 @@
+# --- Terraform files ---
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+
+# --- Lambda Build Artifacts ---
+# You generally do not want to commit the zip files to git, 
+# as they are generated build products.
+*.zip
+
+# --- Python / OS files ---
+__pycache__/
+*.pyc
+.venv/
+env/
+.env
+
+# --- IDE settings ---
+.vscode/
+.idea/
